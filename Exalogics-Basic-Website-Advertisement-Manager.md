@@ -1,0 +1,1 @@
+This script works as an advertisement rotator for multiple files, it is created by Jamal Panhwar of exalogics.com you can download it either from GitHub or directly from our website [https://exalogics.com/scripts/flat_file_ad_manager.shtml](https://exalogics.com/scripts/flat_file_ad_manager.shtml)
